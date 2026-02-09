@@ -38,8 +38,10 @@ section {
   max-width: 750px;
   background-color: #fff;
   padding: 2.5rem;
+  border-bottom: solid 13px #f5f5f5;
+  /* border-bottom: none; */
   /* border-radius: 12px; */
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); */
 }
 
 h2 {
@@ -111,28 +113,26 @@ a:hover {
 }
 
 .project {
-  width: 300px; /* Adjust as needed */
+  width: 1fr; /* Adjust as needed */
   flex: 0 0 auto; /*Prevent flex items from growing or shrinking */
-  margin-bottom: 1.5rem;
+  /* margin-bottom: 1.5rem; */
   padding: 1.5rem;
   background-color: #ffffff;
   border-radius: 8px;
   border: solid 1px #2c3e50;
 }
 .project:hover {
-  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  box-shadow:
+    rgba(0, 0, 0, 0.16) 0px 3px 6px,
+    rgba(0, 0, 0, 0.23) 0px 3px 6px;
   transition: 0.2s;
 }
 
 /* Responsive Styles */
-@media (max-width: 825px) {
+@media (max-width: 650px) {
   .projects-container {
     grid-template-columns: 1fr;
     align-items: center;
-  }
-
-  .project {
-    width: 90%;
   }
 }
 
@@ -154,7 +154,9 @@ a:hover {
 }
 
 .experience-card:hover {
-  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  box-shadow:
+    rgba(0, 0, 0, 0.16) 0px 3px 6px,
+    rgba(0, 0, 0, 0.23) 0px 3px 6px;
   transition: 0.2s;
 }
 
@@ -186,6 +188,41 @@ footer {
   footer {
     position: relative;
     width: auto;
-    margin-top: 2rem;
+  }
+}
+
+/* about section */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 25px;
+  border: 2px solid white;
+  box-shadow:
+    rgba(14, 30, 37, 0.12) 0px 2px 4px,
+    rgba(14, 30, 37, 0.32) 0px 2px 16px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-avatar {
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+  }
+
+  .about-section p {
+    text-align: left;
   }
 }

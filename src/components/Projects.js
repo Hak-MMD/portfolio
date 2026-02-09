@@ -16,7 +16,7 @@ const Projects = () => {
     {
       title: "Helper",
       description:
-        "This is a program with the help of which you will ask or answer questions on any topic with ease!s",
+        "This is a program with the help of which you will ask or answer questions on any topic with ease!",
       link: "https://github.com/Mykola-DMT/Helper",
     },
     // Add more projects as needed
