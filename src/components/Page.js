@@ -6,7 +6,7 @@ import Header from "./Header";
 import OtherExperience from "./OtherExperience";
 import Projects from "./Projects";
 import "../App.css";
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import axios from "axios";
 
 function Page() {
@@ -24,7 +24,7 @@ function Page() {
   const getData = async () => {
     try {
       const response = await axios.get(
-        "https://api-portfolio-hak.onrender.com/data"
+        "https://api-portfolio-hak.onrender.com/data",
       );
       setData(response.data[0]);
     } catch (error) {

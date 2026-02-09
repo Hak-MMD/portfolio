@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import axios from "axios";
 import "./Admin.css";
 
@@ -46,7 +46,7 @@ const Admin = () => {
               username: localStorage.getItem("username"),
               password: localStorage.getItem("password"),
             },
-          }
+          },
         )
         .then((response) => {
           if (response.status === 200) {

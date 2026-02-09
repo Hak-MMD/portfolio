@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 
 const OtherExperience = () => {
   const [clientsCount, setClientsCount] = useState(0);
@@ -11,7 +11,7 @@ const OtherExperience = () => {
     // For now, let's set some placeholder values
     setClientsCount(15);
     setProjects(25);
-    setYearsOfExperience(4);
+    setYearsOfExperience(5);
   }, []);
 
   return (

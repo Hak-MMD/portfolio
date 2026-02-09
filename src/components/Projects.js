@@ -1,7 +1,12 @@
-import React from "react";
-
 const Projects = () => {
   const projects = [
+    {
+      title: "ChadAI",
+      description:
+        "This is a chrome extension that allows you to capture screen and ask AI to answer your questions on any website you visit.",
+      link: "https://github.com/Hak-MMD/chad_website",
+      demoLink: "https://chad-ai-nd2k.onrender.com/",
+    },
     {
       title: "Stock Trading App",
       description:
@@ -13,13 +18,6 @@ const Projects = () => {
       description:
         "This is a program with the help of which you will ask or answer questions on any topic with ease!s",
       link: "https://github.com/Mykola-DMT/Helper",
-    },
-    {
-      title: "ChadAI",
-      description:
-        "This is a chrome extension that allows you to capture screen and ask AI to answer your questions on any website you visit.",
-      link: "https://github.com/Hak-MMD/chad_website",
-      demoLink: "https://chad-ai-nd2k.onrender.com/",
     },
     // Add more projects as needed
   ];

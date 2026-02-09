@@ -1,6 +1,5 @@
-import React from "react";
 import { FaGithub, FaLinkedin, FaFileDownload } from "react-icons/fa";
-import CV from "./MykhayloMaslyukCV.pdf";
+import CV from "../assets/MykhayloMaslyukCV.pdf";
 
 const Header = () => {
   const contact = () => {
